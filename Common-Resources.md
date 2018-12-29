@@ -1,1 +1,0 @@
-Cotton Resources provides mod authors with a selection of different blocks and items that are commonly used. We did all the work for you, there are finished high wuality textures, increadibly structures json files and stunning crafting recipes. All you have to do is to follow our 3-step guide below:
