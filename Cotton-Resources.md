@@ -1,4 +1,4 @@
-Cotton Resources provides mod authors with a selection of different blocks and items that are commonly used. We did all the work for you, there are finished high-quality textures, incredibly structured JSON files and stunning crafting recipes. And we will add whatever you need to Minecraft at runtime! And the best thing about them: We will also handle pesky duplicates, there won't be two different copper ingots that can do the exact same things but have different textures.
+Cotton Resources provides mod authors with a selection of different blocks and items that are commonly used. We did all the work for you, there are finished high-quality textures, incredibly structured JSON files and stunning crafting recipes. And we will add whatever you need to Minecraft at runtime! And the best thing about them: We will also handle pesky duplicates; there won't be two different copper ingots that can do the exact same things but have different textures.
 All you have to do to use them is to follow our 3-step guide below:
 
 ## Using an Item From Cotton Resources:
@@ -41,6 +41,8 @@ Down here is a list of all blocks and items we currently support. This is an eve
 Name | Description | Since Version
 --- | --- | ---
 copper_ingot | Copper is a weak metal with superior electric conductivity. It is commonly used to produce wires. | v.0.0.1
+
+
 ### Blocks
 Name | Description | Since Version
 --- | --- | ---
