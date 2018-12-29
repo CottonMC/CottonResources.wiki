@@ -8,4 +8,4 @@ This is a wiki intended for mod developers that intend to use the cotton API in 
 # TODO: ADD ME
 
 ### Getting Started
-Click [HERE](https://github.com/CottonMC/cotton-resources/wiki/Cotton-Resources)if you are ready to get started using Cotton Resources.
+Click [HERE](https://github.com/CottonMC/cotton-resources/wiki/Cotton-Resources) if you are ready to get started using Cotton Resources.
