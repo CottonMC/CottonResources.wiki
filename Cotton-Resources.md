@@ -40,7 +40,7 @@ Down here is a list of all blocks and items we currently support. This is an eve
 
 Name | Group | Description | Since Version
 --- | --- | --- | ---
-copper_ingot | Copper is a weak metal with superior electric conductivity. It is commonly used to produce wires. | v.0.0.1
+copper_ingot |  | Copper is a weak metal with superior electric conductivity. It is commonly used to produce wires. | v.0.0.1
 
 
 ### Blocks
