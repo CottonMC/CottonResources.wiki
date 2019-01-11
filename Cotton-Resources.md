@@ -9,7 +9,7 @@ public static Item copperIngot;
 
 @Override
 public void onInitialize() {
-    copperIngot = CottonResources.requestItem("copper_ingot");
+    copperIngot = CommonResources.provideItem("copper_ingot");
     //...
 }
 ```
@@ -25,7 +25,7 @@ public static Block copperOre;
 
 @Override
 public void onInitialize() {
-    copperOre = CottonResources.requestBlock("copper_ore");
+    copperOre = CommonResources.provideBlock("copper_ore");
     //...
 }
 ```
