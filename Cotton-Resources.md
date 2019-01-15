@@ -2,39 +2,21 @@ Cotton Resources provides mod authors with a selection of different blocks and i
 All you have to do to use them is to follow our 3-step guide below:
 
 ## Using an Item From Cotton Resources:
-### 1. Request it
-Let's say you want to use copper_ingot in your mod. For this example, we will assume that you want to store it your main mod class. Of course, you can also do this from any other function that is called at init.
-```
-public static Item copperIngot;
-
-@Override
-public void onInitialize() {
-    copperIngot = CommonResources.provideItem("copper_ingot");
-    //...
-}
-```
-### 2. Use it
-Now that Cotton Resources knows that you want to use copper_ingot it will make sure that it and some default recipes are added to minecraft. You can now acces it in you json files (e.g. crafting recipes) by using "cotton:copper_ingot".
+### NOTE
+Please note that Cotton Resources previously needed to know which items/blocks you want to register. Now, it registers everything by default, so you (and players) won't need to worry about that.
+### 1. Use it
+Cotton Resources will make sure that copper_ingot and some default recipes will be added to minecraft. You can now access it in your json files (e.g. crafting recipes) by using "cotton:copper_ingot".
+### 2. ???
 ### 3. Profit!
 
 ## Using a Block From Cotton Resources:
-### 1. Request it
-Let's say you want to use copper_ore in your mod. For this example, we will assume that you want to store it your main mod class. Of course, you can also do this from any other function that is called at init.
-```
-public static Block copperOre;
-
-@Override
-public void onInitialize() {
-    copperOre = CommonResources.provideBlock("copper_ore");
-    //...
-}
-```
-### 2. Use it
-Now that Cotton Resources knows that you want to use copper_ore it will make sure that it, some default recipes, and it's BlockItem are added to minecraft. You can now acces it in you json files (e.g. crafting recipes) by using "cotton:copper_ore".
+### 1. Use it
+Cotton Resources  will make sure that copper_ore, some default recipes, and its BlockItem will be added to minecraft. You can now access it in your json files (e.g. crafting recipes) by using "cotton:copper_ore".
+### 2. ???
 ### 3. Profit!
 
 ## Supported Item and Blocks
-Down here is a list of all blocks and items we currently support. This is an evergrowing list, so make sure to check back frequently.
+Down here is a list of all blocks and items we currently support. This is an ever-growing list, so make sure to check back frequently.
 
 # Base Materials
 
